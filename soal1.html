@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NIM_Soal1</title>
+    <link type="text/css" rel="stylesheet" href="style1.css">
+</head>
+<body onload="">
+    <form>
+        <div class="form-group">
+            <label>Nama</label>
+            <input type="text" class="form-control" id="nama" readonly>
+        </div>
+        <div class="form-group">
+            <label>NIM</label>
+            <input type="text" class="form-control" id="nim" readonly>
+        </div>
+    </form>
+    <script type="text/javascript">
+		window.onload = function() {
+            document.getElementById("nama").value = prompt("Masukkan Nama kamu:");
+            document.getElementById("nim").value = prompt("Masukkan NIM kamu:");
+        }
+    </script>
+
+</body>
+</html>
